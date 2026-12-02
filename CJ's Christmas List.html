@@ -1,0 +1,225 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>CJ's Christmas List</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: single narrow column, ranked rows with a large rank numeral at left and a link button at right */
+:root {
+  --bg: #f5f6f4;
+  --surface: #ffffff;
+  --fg: #16201c;
+  --muted: #5d6b65;
+  --line: #dfe4e1;
+  --accent: #1f6b4f;
+  --accent-fg: #ffffff;
+  --rank: #b9c4be;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101613; --surface: #17201c; --fg: #eaf0ed; --muted: #93a39b;
+    --line: #26332d; --accent: #5fc79b; --accent-fg: #0c1511; --rank: #3a4a42;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101613; --surface: #17201c; --fg: #eaf0ed; --muted: #93a39b;
+  --line: #26332d; --accent: #5fc79b; --accent-fg: #0c1511; --rank: #3a4a42;
+  color-scheme: dark;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  padding-block: 40px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 640px; margin: 0 auto; }
+h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 7vw, 2.75rem);
+  line-height: 1.1;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+.sub { color: var(--muted); margin: 0 0 32px; }
+ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+li {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.rank {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--rank);
+  width: 2.2ch;
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+.info { flex: 1; min-width: 0; }
+.name { font-weight: 600; margin: 0; }
+.detail { color: var(--muted); font-size: 0.9rem; margin: 2px 0 0; }
+a.btn {
+  flex: none;
+  background: var(--accent);
+  color: var(--accent-fg);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+a.btn:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+.nolink { color: var(--muted); font-size: 0.9rem; flex: none; }
+li.group { flex-wrap: wrap; align-items: flex-start; }
+.subs { flex-basis: 100%; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--line); padding-top: 12px; margin-left: calc(2.2ch + 16px); }
+.subrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.subrow .info { flex: 1 1 12rem; }
+.price { flex: none; font-weight: 600; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.total { margin-top: 20px; padding: 16px; border-top: 2px solid var(--fg); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.total .label { font-weight: 600; }
+.total .amt { font-family: var(--font-display); font-weight: 700; font-size: 1.75rem; font-variant-numeric: tabular-nums; }
+.note { color: var(--muted); font-size: 0.85rem; margin: 8px 0 0; }
+.foot { color: var(--muted); font-size: 0.85rem; margin: 28px 0 0; }
+@media (max-width: 480px) {
+  li { flex-wrap: wrap; }
+  .info { flex-basis: calc(100% - 4rem); }
+  li > .price, .nolink { margin-left: calc(2.2ch + 16px); }
+  a.btn { margin-left: auto; }
+}
+</style>
+
+<main>
+  <h1>CJ's Christmas List</h1>
+  <p class="sub">The items at the top are what I want the most, but anything on this list would be great. It's generally order from most wanted to least, but everything on this would be great.</p>
+
+  <ol>
+    <li>
+      <span class="rank">1</span>
+      <div class="info">
+        <p class="name">Money</p>
+        <p class="detail">Cash or a gift card, any amount</p>
+      </div>
+      <span class="nolink">No link</span>
+    </li>
+    <li>
+      <span class="rank">2</span>
+      <div class="info">
+        <p class="name">ASICS Gel-1130</p>
+        <p class="detail">Grey / pure silver &middot; men's size 11</p>
+      </div>
+      <span class="price">$110</span>
+      <a class="btn" href="https://www.champssports.com/product/~/A609023.html" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">3</span>
+      <div class="info">
+        <p class="name">Calvin Klein reversible belt</p>
+        <p class="detail">Pebbled leather &middot; size small</p>
+      </div>
+      <span class="price">$38.70</span>
+      <a class="btn" href="https://www.calvinklein.us/en/men/accessories/belts/pebbled-leather-reversible-belt/LL000220-010.html" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">4</span>
+      <div class="info">
+        <p class="name">Zippo double torch insert</p>
+        <p class="detail">Butane lighter insert</p>
+      </div>
+      <span class="price">$23.95</span>
+      <a class="btn" href="https://zippo.com/products/double-torch-butane-lighter-insert" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">5</span>
+      <div class="info">
+        <p class="name">Seasoned leather messenger bag</p>
+        <p class="detail">Carbon2Cobalt &middot; color as shown on the page</p>
+      </div>
+      <span class="price">$149</span>
+      <a class="btn" href="https://www.carbon2cobalt.com/Seasoned-Leather-Messenger-Bag-199389?quantity=1&amp;color=242" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">6</span>
+      <div class="info">
+        <p class="name">La Sportiva Tarantula Boulder climbing shoes</p>
+        <p class="detail">Men's size 11.5</p>
+      </div>
+      <span class="price">$96.75</span>
+      <a class="btn" href="https://www.backcountry.com/la-sportiva-tarantula-boulder-climbing-shoe-mens" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">7</span>
+      <div class="info">
+        <p class="name">EDJY nail clippers</p>
+        <p class="detail">Fingernail clippers</p>
+      </div>
+      <span class="price">~$18</span>
+      <a class="btn" href="https://www.amazon.com/dp/B0F9BX1TJX" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">8</span>
+      <div class="info">
+        <p class="name">Stanley gym water bottle</p>
+        <p class="detail">Black &middot; leakproof, insulated stainless steel</p>
+      </div>
+      <span class="price">~$45</span>
+      <a class="btn" href="https://www.amazon.com/dp/B0DYRCX2P7?th=1" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li>
+      <span class="rank">9</span>
+      <div class="info">
+        <p class="name">GuruNanda oil pulling mouthwash</p>
+        <p class="detail">Coconut oil pulling with essential oils</p>
+      </div>
+      <span class="price">~$15</span>
+      <a class="btn" href="https://www.amazon.com/dp/B0CNVMW5PM?th=1" target="_blank" rel="noopener noreferrer">View item</a>
+    </li>
+    <li class="group">
+      <span class="rank">10</span>
+      <div class="info">
+        <p class="name">Voice health items</p>
+        <p class="detail">A set of things that help me look after my voice</p>
+      </div>
+      <div class="subs">
+        <div class="subrow">
+          <div class="info"><p class="name">Levoit humidifier</p><p class="detail">Black</p></div>
+          <span class="price">~$65</span>
+          <a class="btn" href="https://www.amazon.com/dp/B0C9HBKQ5D?th=1" target="_blank" rel="noopener noreferrer">View item</a>
+        </div>
+        <div class="subrow">
+          <div class="info"><p class="name">Navage nasal irrigator</p><p class="detail">Nasal irrigation</p></div>
+          <span class="price">~$99</span>
+          <a class="btn" href="https://www.amazon.com/dp/B07FK36Q18?th=1" target="_blank" rel="noopener noreferrer">View item</a>
+        </div>
+        <div class="subrow">
+          <div class="info"><p class="name">Vicks personal steam inhaler</p><p class="detail">Steam inhaler</p></div>
+          <span class="price">~$43</span>
+          <a class="btn" href="https://www.amazon.com/dp/B075FYVVFH?th=1" target="_blank" rel="noopener noreferrer">View item</a>
+        </div>
+        <div class="subrow">
+          <div class="info"><p class="name">Portable nebulizer</p><p class="detail">Rechargeable</p></div>
+          <span class="price">~$50</span>
+          <a class="btn" href="https://www.amazon.com/dp/B0HLKNXY9L" target="_blank" rel="noopener noreferrer">View item</a>
+        </div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="total"><span class="label">Estimated total, not counting money</span><span class="amt">~$755</span></div>
+  <p class="note">Prices checked Dec 2, 2026. A ~ means an estimate based on similar listings. Prices and sales change, so the real total may differ a bit.</p>
+
+  <p class="foot">Christmas 2026. Thank you!</p>
+</main>
+
+</body></html>
